@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-29T13:25:23.193Z",
+ "checkedAt": "2026-11-29T21:46:51.865Z",
  "episodes": [
   {
    "id": "-GGCOc_x-PA",
@@ -280,20 +280,6 @@
    "embeddable": true,
    "thumbnail": "https://i.ytimg.com/vi/iESKB7Kdgog/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=iESKB7Kdgog"
-  },
-  {
-   "id": "k2iT2Q3ShaI",
-   "title": "#HotMakes Ep 179 - BAD IDEAS ONLY w/ Austin Bradley!",
-   "number": 179,
-   "channel": "HotMakes",
-   "channelId": "UCeqoSThyqiZgIMhGBCCLLcg",
-   "publishedAt": "2024-08-13T13:09:56Z",
-   "startedAt": "2024-08-12T23:01:57Z",
-   "scheduledAt": "2024-08-12T23:00:00Z",
-   "status": "completed",
-   "embeddable": true,
-   "thumbnail": "https://i.ytimg.com/vi/k2iT2Q3ShaI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=k2iT2Q3ShaI"
   },
   {
    "id": "kL0CTC1y2iw",
@@ -672,6 +658,20 @@
    "embeddable": true,
    "thumbnail": "https://i.ytimg.com/vi/Xc8sa75_7c8/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Xc8sa75_7c8"
+  },
+  {
+   "id": "zgDn8-K_3og",
+   "title": "#HotMakes Ep 227 - Bones, Bears, & Print-in-Place Sorcery w/ LittleTup!",
+   "number": 227,
+   "channel": "HotMakes",
+   "channelId": "UCeqoSThyqiZgIMhGBCCLLcg",
+   "publishedAt": "2026-11-29T17:19:22Z",
+   "startedAt": null,
+   "scheduledAt": "2026-12-01T00:00:00Z",
+   "status": "upcoming",
+   "embeddable": true,
+   "thumbnail": "https://i.ytimg.com/vi/zgDn8-K_3og/hqdefault.jpg?v=6b0c5e9d",
+   "url": "https://www.youtube.com/watch?v=zgDn8-K_3og"
   },
   {
    "id": "ZgxtKSqwj5A",
