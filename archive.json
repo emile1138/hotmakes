@@ -1,6 +1,6 @@
 {
  "archiveComplete": true,
- "checkedAt": "2026-11-30T22:53:32.012Z",
+ "checkedAt": "2026-12-02T07:15:09.656Z",
  "episodes": [
   {
    "id": "zgDn8-K_3og",
@@ -8,12 +8,12 @@
    "number": 227,
    "channel": "HotMakes",
    "channelId": "UCeqoSThyqiZgIMhGBCCLLcg",
-   "publishedAt": "2026-11-29T17:19:22Z",
-   "startedAt": null,
+   "publishedAt": "2026-12-01T14:38:39Z",
+   "startedAt": "2026-12-01T00:05:04Z",
    "scheduledAt": "2026-12-01T00:00:00Z",
-   "status": "upcoming",
+   "status": "completed",
    "embeddable": true,
-   "thumbnail": "https://i.ytimg.com/vi/zgDn8-K_3og/hqdefault.jpg?v=6b0c5e9d",
+   "thumbnail": "https://i.ytimg.com/vi/zgDn8-K_3og/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=zgDn8-K_3og"
   },
   {
