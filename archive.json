@@ -1,6 +1,6 @@
 {
  "archiveComplete": true,
- "checkedAt": "2026-12-28T20:18:44.457Z",
+ "checkedAt": "2026-12-29T17:31:09.579Z",
  "episodes": [
   {
    "id": "vAWAJBOVt4k",
@@ -8,12 +8,12 @@
    "number": 228,
    "channel": "HotMakes",
    "channelId": "UCeqoSThyqiZgIMhGBCCLLcg",
-   "publishedAt": "2026-12-28T00:43:14Z",
-   "startedAt": null,
+   "publishedAt": "2026-12-29T03:46:05Z",
+   "startedAt": "2026-12-29T00:01:38Z",
    "scheduledAt": "2026-12-29T00:00:00Z",
-   "status": "upcoming",
+   "status": "completed",
    "embeddable": true,
-   "thumbnail": "https://i.ytimg.com/vi/vAWAJBOVt4k/hqdefault.jpg?v=6b32b8f6",
+   "thumbnail": "https://i.ytimg.com/vi/vAWAJBOVt4k/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=vAWAJBOVt4k"
   },
   {
